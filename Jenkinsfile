@@ -4,7 +4,7 @@ pipeline {
     }
 
     environment {
-        APELLIDO = "demo1" // Cambiar por apellido
+        APELLIDO = "leon" // Cambiar por apellido
         ACR_NAME = "acrglobalcicd"
         ACR_LOGIN_SERVER = "${ACR_NAME}.azurecr.io"
         IMAGE_NAME = "my-nodejs-app-${APELLIDO}"
